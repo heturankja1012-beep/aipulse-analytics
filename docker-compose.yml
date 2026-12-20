@@ -1,0 +1,22 @@
+services:
+  aipulse:
+    build: .
+    container_name: aipulse
+    ports:
+      - "8000:8000"
+    environment:
+      SECRET_KEY: ${SECRET_KEY:-change-this-to-a-long-random-string-at-least-32-characters}
+      ENVIRONMENT: production
+      ADMIN_EMAIL: ${ADMIN_EMAIL:-admin@aipulse.ai}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:-Admin@12345!}
+      ACCESS_TOKEN_EXPIRE_MINUTES: ${ACCESS_TOKEN_EXPIRE_MINUTES:-720}
+      MAX_UPLOAD_MB: ${MAX_UPLOAD_MB:-15}
+      MAX_DATASET_ROWS: ${MAX_DATASET_ROWS:-50000}
+      MAX_BATCH_ROWS: ${MAX_BATCH_ROWS:-2000}
+    volumes:
+      # Keeps the database, uploaded datasets, trained models and reports between restarts.
+      - aipulse_storage:/app/backend/storage
+    restart: unless-stopped
+
+volumes:
+  aipulse_storage:
