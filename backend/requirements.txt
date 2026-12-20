@@ -1,0 +1,19 @@
+fastapi>=0.115
+uvicorn[standard]>=0.32
+sqlalchemy>=2.0
+pydantic>=2.9
+python-dotenv>=1.0
+PyJWT>=2.9
+python-multipart>=0.0.12
+pandas>=2.2
+numpy>=2.1
+scikit-learn>=1.6
+joblib>=1.4
+openpyxl>=3.1
+reportlab>=4.2
+matplotlib>=3.9
+httpx>=0.27
+pytest>=8.3
+# Optional. The app runs without these and enables them when import succeeds.
+# xgboost>=2.1
+# shap>=0.46
