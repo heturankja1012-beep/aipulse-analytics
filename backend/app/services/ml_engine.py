@@ -882,7 +882,7 @@ def _explain_best(best, task, results, runner_up, best_cv, best_test_score, impo
         second = runner_up[0]
         gap = None
         if best_cv is not None and second["cv"].get("mean") is not None:
-            gap = float(best_cv) - float(second["cv"].get("mean"))
+            gap = float(best_cv) - float(second["cv"]["mean"])
         if gap is not None and gap < 0.005:
             parts.append(f"{second['name']} is almost tied (difference {gap:.4f}). Prefer the simpler model if inference speed or interpretation matters.")
         elif gap is not None:

@@ -1,0 +1,911 @@
+customer_id,tenure_months,monthly_charges,total_charges,contract_type,internet_service,support_calls,age,autopay,churn
+C-2000,46,38.76,1746.61,month-to-month,dsl,4.0,21,no,0.0
+C-2001,12,111.44,1280.44,month-to-month,dsl,0.0,71,yes,0.0
+C-2002,68,72.92,4884.14,month-to-month,fiber optic,1.0,61,yes,0.0
+C-2003,4,39.11,221.44,month-to-month,dsl,1.0,53,no,0.0
+C-2004,48,84.01,3904.72,two year,none,0.0,56,no,0.0
+C-2005,32,40.42,1239.0,month-to-month,dsl,2.0,18,no,0.0
+C-2006,48,28.1,1356.61,month-to-month,fiber optic,1.0,47,yes,1.0
+C-2007,56,87.79,5018.83,month-to-month,none,3.0,29,yes,0.0
+C-2008,50,32.63,1667.5,one year,dsl,1.0,59,yes,0.0
+C-2009,47,32.2,1458.41,month-to-month,dsl,3.0,76,no,1.0
+C-2010,61,93.03,5774.24,month-to-month,fiber optic,1.0,51,no,0.0
+C-2011,51,27.3,1304.22,two year,dsl,2.0,56,yes,0.0
+C-2012,59,99.74,5901.91,month-to-month,fiber optic,2.0,60,no,0.0
+C-2013,30,98.43,2984.61,month-to-month,fiber optic,2.0,76,yes,0.0
+C-2014,15,35.57,476.28,month-to-month,dsl,2.0,20,no,1.0
+C-2015,17,71.76,1265.26,one year,none,4.0,37,yes,0.0
+C-2016,45,31.28,1374.2,one year,fiber optic,1.0,34,yes,0.0
+C-2017,39,82.73,3271.65,two year,none,0.0,63,no,0.0
+C-2018,6,28.04,48.67,month-to-month,none,2.0,46,no,0.0
+C-2019,15,112.67,1711.82,two year,fiber optic,1.0,66,yes,0.0
+C-2020,70,41.94,2909.01,one year,fiber optic,1.0,47,yes,0.0
+C-2021,53,87.56,,month-to-month,dsl,4.0,79,no,0.0
+C-2022,55,,1884.74,month-to-month,dsl,1.0,66,yes,0.0
+C-2023,15,42.12,713.0,month-to-month,fiber optic,0.0,19,no,1.0
+C-2024,5,65.29,359.44,two year,dsl,2.0,80,no,0.0
+C-2025,21,77.02,1609.13,month-to-month,dsl,2.0,77,yes,0.0
+C-2026,62,117.89,7360.38,month-to-month,dsl,2.0,20,yes,0.0
+C-2027,37,24.49,957.74,one year,dsl,0.0,42,yes,0.0
+C-2028,57,22.03,1286.38,two year,fiber optic,1.0,79,no,0.0
+C-2029,36,55.64,1854.04,one year,fiber optic,2.0,70,yes,0.0
+C-2030,36,57.15,1993.53,one year,fiber optic,0.0,47,no,0.0
+C-2031,44,106.85,4791.37,month-to-month,none,3.0,52,yes,0.0
+C-2032,70,109.61,7591.06,two year,none,3.0,19,no,0.0
+C-2033,32,106.53,3466.32,month-to-month,dsl,0.0,53,yes,0.0
+C-2034,43,35.75,1583.17,month-to-month,fiber optic,4.0,59,yes,1.0
+C-2035,67,61.56,4077.35,two year,dsl,0.0,40,no,0.0
+C-2036,27,93.6,2397.51,month-to-month,fiber optic,0.0,37,no,0.0
+C-2037,61,52.01,3135.63,month-to-month,fiber optic,1.0,70,yes,0.0
+C-2038,39,85.67,3476.2,one year,fiber optic,1.0,46,yes,0.0
+C-2039,64,44.77,2809.17,month-to-month,dsl,3.0,34,no,0.0
+C-2040,34,53.05,1752.07,month-to-month,fiber optic,1.0,41,yes,1.0
+C-2041,46,104.6,4746.76,one year,dsl,2.0,49,yes,0.0
+C-2042,24,46.05,1184.16,one year,none,0.0,34,yes,0.0
+C-2043,46,114.58,5254.89,one year,dsl,5.0,53,yes,0.0
+C-2044,24,51.4,1192.92,month-to-month,fiber optic,2.0,72,no,1.0
+C-2045,44,24.26,1159.32,one year,none,0.0,64,no,0.0
+C-2046,57,46.47,2686.46,two year,dsl,2.0,32,yes,0.0
+C-2047,32,38.44,1170.33,month-to-month,dsl,1.0,47,no,0.0
+C-2048,31,70.66,2110.93,month-to-month,dsl,2.0,52,yes,1.0
+C-2049,24,32.82,862.96,month-to-month,none,2.0,60,no,0.0
+C-2050,53,82.1,4352.39,month-to-month,dsl,1.0,65,yes,0.0
+C-2051,43,105.99,4456.88,month-to-month,dsl,0.0,48,yes,0.0
+C-2052,38,56.8,2042.5,one year,dsl,2.0,37,no,0.0
+C-2053,2,38.18,3.82,two year,fiber optic,1.0,59,yes,0.0
+C-2054,8,60.4,402.63,month-to-month,dsl,2.0,25,yes,1.0
+C-2055,1,97.45,-35.55,one year,fiber optic,2.0,60,yes,0.0
+C-2056,62,78.78,4812.89,month-to-month,fiber optic,1.0,74,no,0.0
+C-2057,62,31.71,1906.28,month-to-month,fiber optic,1.0,62,yes,0.0
+C-2058,5,73.57,337.78,one year,fiber optic,1.0,45,no,0.0
+C-2059,4,66.94,377.8,month-to-month,fiber optic,2.0,69,no,1.0
+C-2060,57,53.4,3026.46,two year,dsl,2.0,51,no,0.0
+C-2061,38,32.58,1227.15,month-to-month,fiber optic,3.0,52,yes,0.0
+C-2062,23,116.19,2705.47,month-to-month,fiber optic,1.0,71,no,1.0
+C-2063,45,38.9,1735.07,month-to-month,none,3.0,30,yes,0.0
+C-2064,18,40.5,755.01,month-to-month,none,1.0,67,no,1.0
+C-2065,15,35.98,557.94,two year,dsl,1.0,60,no,0.0
+C-2066,27,76.74,2079.95,one year,fiber optic,2.0,51,yes,0.0
+C-2067,65,64.59,4378.17,month-to-month,fiber optic,3.0,22,no,0.0
+C-2068,56,45.96,2632.98,month-to-month,fiber optic,0.0,66,yes,0.0
+C-2069,14,63.22,814.77,one year,fiber optic,1.0,31,yes,0.0
+C-2070,41,86.66,3577.12,one year,none,1.0,74,yes,0.0
+C-2071,64,49.04,3087.1,month-to-month,dsl,2.0,67,no,0.0
+C-2072,69,109.86,7609.35,month-to-month,fiber optic,2.0,40,no,0.0
+C-2073,55,51.41,2738.16,month-to-month,none,2.0,45,no,0.0
+C-2074,10,41.03,338.29,month-to-month,fiber optic,3.0,19,yes,1.0
+C-2075,18,113.64,2067.87,month-to-month,fiber optic,0.0,49,no,0.0
+C-2076,16,99.81,1661.81,month-to-month,fiber optic,0.0,21,no,1.0
+C-2077,11,54.94,637.01,month-to-month,fiber optic,3.0,80,no,1.0
+C-2078,13,102.78,1391.66,month-to-month,none,3.0,58,yes,0.0
+C-2079,23,71.81,1675.93,month-to-month,fiber optic,1.0,32,yes,1.0
+C-2080,40,55.29,2222.81,two year,dsl,0.0,68,no,0.0
+C-2081,29,102.6,2942.66,one year,fiber optic,2.0,19,yes,1.0
+C-2082,31,94.21,2973.36,month-to-month,none,2.0,52,yes,1.0
+C-2083,18,50.6,977.42,month-to-month,dsl,2.0,25,yes,1.0
+C-2084,11,80.24,878.54,month-to-month,dsl,1.0,21,yes,0.0
+C-2085,72,57.46,4129.52,two year,fiber optic,0.0,33,yes,0.0
+C-2086,44,22.1,1075.84,one year,none,2.0,36,yes,0.0
+C-2087,17,114.33,1942.28,month-to-month,dsl,3.0,63,no,0.0
+C-2088,59,74.76,4415.76,two year,fiber optic,2.0,74,no,0.0
+C-2089,60,79.45,4798.47,two year,none,1.0,66,yes,0.0
+C-2090,70,79.59,5564.94,two year,fiber optic,2.0,64,yes,
+C-2091,12,74.86,845.0,month-to-month,fiber optic,1.0,53,no,1.0
+C-2092,47,49.84,2367.05,month-to-month,dsl,2.0,41,yes,0.0
+C-2093,71,115.27,8181.65,one year,fiber optic,1.0,34,no,0.0
+C-2094,59,81.68,4938.87,month-to-month,dsl,2.0,77,no,
+C-2095,17,86.41,1520.22,one year,fiber optic,3.0,50,yes,0.0
+C-2096,65,65.66,4229.19,one year,fiber optic,4.0,53,yes,0.0
+C-2097,31,49.63,1585.92,month-to-month,fiber optic,4.0,18,yes,1.0
+C-2098,36,28.18,1034.49,month-to-month,fiber optic,1.0,46,no,1.0
+C-2099,41,55.62,2365.53,month-to-month,none,0.0,60,yes,0.0
+C-2100,56,38.91,2144.87,month-to-month,dsl,3.0,49,no,0.0
+C-2101,9,85.56,782.3,one year,dsl,0.0,56,no,0.0
+C-2102,39,106.38,4142.38,one year,fiber optic,1.0,69,no,0.0
+C-2103,59,51.06,3016.34,month-to-month,dsl,2.0,19,no,0.0
+C-2104,40,53.96,2100.86,one year,fiber optic,2.0,74,yes,0.0
+C-2105,20,86.35,1764.43,month-to-month,fiber optic,2.0,69,yes,1.0
+C-2106,5,36.33,208.82,one year,dsl,0.0,44,no,0.0
+C-2107,40,111.23,4532.74,month-to-month,dsl,4.0,66,yes,0.0
+C-2108,51,56.93,2902.78,one year,dsl,2.0,22,yes,0.0
+C-2109,40,31.72,1242.03,one year,none,1.0,37,yes,0.0
+C-2110,71,38.77,2803.97,month-to-month,dsl,1.0,24,yes,0.0
+C-2111,44,111.54,4856.14,one year,fiber optic,1.0,58,no,
+C-2112,37,45.72,1762.16,two year,fiber optic,2.0,71,yes,0.0
+C-2113,4,85.58,412.7,month-to-month,fiber optic,2.0,55,no,1.0
+C-2114,41,,1598.31,one year,dsl,0.0,62,no,0.0
+C-2115,13,40.63,552.67,two year,none,,27,yes,0.0
+C-2116,53,106.41,5608.11,two year,none,0.0,76,no,0.0
+C-2117,12,36.21,441.62,month-to-month,fiber optic,5.0,30,yes,1.0
+C-2118,66,23.8,1595.5,one year,none,3.0,51,yes,0.0
+C-2119,22,70.12,1506.23,two year,dsl,1.0,61,yes,0.0
+C-2120,32,,3440.89,one year,dsl,1.0,71,yes,0.0
+C-2121,11,53.3,624.01,month-to-month,dsl,2.0,76,yes,0.0
+C-2122,16,34.3,490.81,month-to-month,fiber optic,0.0,55,yes,1.0
+C-2123,67,116.29,7913.82,one year,fiber optic,1.0,54,yes,0.0
+C-2124,21,86.97,1832.7,month-to-month,none,2.0,44,yes,0.0
+C-2125,37,103.67,3764.67,month-to-month,fiber optic,1.0,53,no,0.0
+C-2126,71,94.21,6634.94,month-to-month,fiber optic,0.0,60,yes,0.0
+C-2127,45,89.03,4103.06,one year,fiber optic,5.0,58,no,0.0
+C-2128,3,58.92,295.38,month-to-month,fiber optic,2.0,55,no,0.0
+C-2129,26,53.14,1447.26,two year,none,3.0,45,no,1.0
+C-2130,28,90.83,2629.0,one year,fiber optic,1.0,30,no,0.0
+C-2131,20,,1895.08,two year,fiber optic,2.0,21,no,0.0
+C-2132,18,113.26,2074.88,two year,dsl,0.0,44,no,0.0
+C-2133,37,76.59,2855.22,month-to-month,dsl,1.0,42,no,0.0
+C-2134,28,50.28,1442.93,one year,fiber optic,2.0,56,no,0.0
+C-2135,22,68.99,1565.62,month-to-month,fiber optic,1.0,74,yes,0.0
+C-2136,30,80.92,2379.4,two year,fiber optic,2.0,62,no,0.0
+C-2137,25,62.97,1621.83,month-to-month,fiber optic,3.0,68,no,0.0
+C-2138,17,97.95,1759.96,one year,fiber optic,2.0,54,yes,0.0
+C-2139,33,78.12,2564.55,two year,fiber optic,1.0,76,yes,0.0
+C-2140,68,22.91,1537.52,month-to-month,dsl,1.0,77,no,0.0
+C-2141,37,76.7,2868.88,two year,none,2.0,27,no,0.0
+C-2142,44,82.83,3602.29,month-to-month,none,4.0,58,yes,0.0
+C-2143,71,109.87,7715.18,month-to-month,fiber optic,1.0,49,yes,0.0
+C-2144,45,61.72,2852.0,month-to-month,fiber optic,0.0,79,yes,0.0
+C-2145,17,77.15,1282.24,month-to-month,none,2.0,54,no,1.0
+C-2146,29,67.6,1961.6,one year,dsl,0.0,19,no,0.0
+C-2147,36,73.04,2589.78,two year,dsl,1.0,31,no,0.0
+C-2148,35,28.46,1079.09,month-to-month,fiber optic,1.0,26,yes,0.0
+C-2149,11,108.14,1245.0,one year,fiber optic,0.0,30,yes,1.0
+C-2150,8,109.4,859.55,two year,dsl,2.0,24,no,0.0
+C-2151,26,74.61,1863.17,one year,dsl,2.0,67,no,0.0
+C-2152,66,75.43,4955.83,month-to-month,fiber optic,3.0,49,yes,0.0
+C-2153,52,27.53,1468.62,two year,none,3.0,60,yes,0.0
+C-2154,61,79.4,4855.66,month-to-month,dsl,2.0,80,yes,0.0
+C-2155,13,63.2,828.69,one year,dsl,2.0,58,no,0.0
+C-2156,30,,2715.86,one year,fiber optic,1.0,48,no,0.0
+C-2157,42,26.52,1163.16,one year,dsl,1.0,34,yes,0.0
+C-2158,32,90.25,2885.28,month-to-month,dsl,3.0,65,no,0.0
+C-2159,31,49.54,1564.99,month-to-month,fiber optic,3.0,49,no,1.0
+C-2160,26,84.56,2134.41,one year,dsl,2.0,65,no,0.0
+C-2161,4,82.2,494.8,month-to-month,dsl,1.0,19,yes,0.0
+C-2162,62,43.78,2695.91,month-to-month,dsl,0.0,28,yes,0.0
+C-2163,68,64.28,4384.27,one year,fiber optic,1.0,26,no,0.0
+C-2164,6,102.22,650.14,one year,none,1.0,60,no,0.0
+C-2165,30,80.14,2377.5,month-to-month,dsl,2.0,50,no,0.0
+C-2166,38,28.6,1087.31,month-to-month,fiber optic,1.0,37,no,0.0
+C-2167,57,64.52,3677.36,two year,fiber optic,2.0,37,yes,0.0
+C-2168,72,51.93,3679.55,month-to-month,fiber optic,2.0,56,yes,0.0
+C-2169,30,83.6,2536.51,month-to-month,fiber optic,3.0,78,yes,1.0
+C-2170,54,81.0,4266.8,month-to-month,dsl,1.0,80,no,0.0
+C-2171,68,23.0,1677.93,month-to-month,dsl,0.0,47,yes,1.0
+C-2172,60,80.34,4871.94,two year,fiber optic,2.0,60,no,0.0
+C-2173,21,92.55,1985.09,month-to-month,none,1.0,23,no,1.0
+C-2174,59,95.8,5539.32,month-to-month,fiber optic,1.0,77,no,0.0
+C-2175,30,27.66,778.29,month-to-month,dsl,0.0,19,no,1.0
+C-2176,2,51.15,192.61,month-to-month,none,0.0,39,no,1.0
+C-2177,55,62.44,3704.03,month-to-month,dsl,2.0,63,yes,0.0
+C-2178,61,39.26,2472.52,two year,dsl,0.0,79,no,0.0
+C-2179,25,62.39,1627.15,one year,dsl,3.0,28,yes,0.0
+C-2180,33,28.83,985.51,month-to-month,fiber optic,,59,yes,1.0
+C-2181,27,32.87,832.4,month-to-month,fiber optic,1.0,29,no,1.0
+C-2182,9,86.19,840.4,month-to-month,fiber optic,0.0,21,no,1.0
+C-2183,72,47.21,3327.54,month-to-month,fiber optic,2.0,44,yes,0.0
+C-2184,2,90.29,101.89,one year,fiber optic,2.0,54,yes,0.0
+C-2185,41,26.62,1008.64,month-to-month,fiber optic,0.0,34,yes,0.0
+C-2186,2,76.02,215.46,one year,none,1.0,79,no,0.0
+C-2187,50,59.58,2975.27,two year,none,1.0,56,no,0.0
+C-2188,65,98.51,6409.71,month-to-month,dsl,1.0,45,yes,0.0
+C-2189,47,97.26,4570.22,two year,dsl,0.0,48,no,0.0
+C-2190,44,58.05,2481.03,month-to-month,fiber optic,2.0,47,no,0.0
+C-2191,60,81.78,4863.2,month-to-month,fiber optic,1.0,25,no,1.0
+C-2192,71,43.84,3072.31,two year,dsl,2.0,56,yes,0.0
+C-2193,63,77.72,4805.02,month-to-month,dsl,2.0,67,no,0.0
+C-2194,17,29.8,473.83,one year,fiber optic,2.0,44,yes,0.0
+C-2195,41,63.72,2542.24,one year,dsl,1.0,44,yes,0.0
+C-2196,59,39.54,2370.41,month-to-month,dsl,0.0,75,yes,0.0
+C-2197,22,106.8,2392.56,two year,fiber optic,2.0,56,yes,0.0
+C-2198,49,64.71,3086.7,month-to-month,fiber optic,1.0,36,no,0.0
+C-2199,2,78.71,138.14,two year,fiber optic,2.0,18,yes,0.0
+C-2200,64,56.6,3743.04,month-to-month,dsl,2.0,69,yes,0.0
+C-2201,45,49.72,,month-to-month,none,2.0,57,yes,0.0
+C-2202,54,41.48,2267.65,month-to-month,dsl,2.0,57,yes,0.0
+C-2203,60,109.54,6579.26,two year,dsl,0.0,35,no,0.0
+C-2204,16,98.75,1651.04,month-to-month,dsl,4.0,29,yes,0.0
+C-2205,33,34.79,1167.28,two year,fiber optic,0.0,49,yes,0.0
+C-2206,62,93.69,5780.75,month-to-month,dsl,3.0,65,no,0.0
+C-2207,12,,750.5,month-to-month,dsl,0.0,36,yes,1.0
+C-2208,60,23.48,1414.09,month-to-month,dsl,1.0,51,no,0.0
+C-2209,21,72.72,1521.16,month-to-month,fiber optic,0.0,80,no,0.0
+C-2210,42,34.48,1362.42,two year,none,2.0,31,no,1.0
+C-2211,37,42.15,1640.35,month-to-month,none,0.0,32,no,0.0
+C-2212,50,88.82,4510.32,one year,fiber optic,0.0,32,yes,0.0
+C-2213,61,46.69,2780.22,one year,fiber optic,2.0,75,no,0.0
+C-2214,26,107.62,2778.57,month-to-month,fiber optic,1.0,51,no,0.0
+C-2215,13,85.09,1091.54,one year,dsl,0.0,75,yes,0.0
+C-2216,31,101.9,3083.73,two year,dsl,1.0,77,no,0.0
+C-2217,45,81.06,3526.36,one year,fiber optic,0.0,44,yes,0.0
+C-2218,55,105.41,5753.96,month-to-month,dsl,1.0,21,no,0.0
+C-2219,55,56.72,3096.43,one year,fiber optic,1.0,37,no,0.0
+C-2220,25,74.72,1774.32,one year,dsl,0.0,52,yes,0.0
+C-2221,68,71.53,4875.54,month-to-month,fiber optic,0.0,42,no,0.0
+C-2222,6,108.76,728.15,one year,dsl,2.0,18,no,0.0
+C-2223,9,37.83,395.21,month-to-month,dsl,2.0,80,no,0.0
+C-2224,2,77.49,146.75,one year,fiber optic,0.0,37,yes,0.0
+C-2225,67,94.43,6207.18,two year,fiber optic,0.0,56,no,0.0
+C-2226,13,57.52,794.28,two year,none,0.0,77,no,0.0
+C-2227,44,105.29,4642.28,two year,dsl,1.0,52,yes,0.0
+C-2228,59,57.81,3438.37,one year,none,3.0,61,no,0.0
+C-2229,56,38.64,2289.69,one year,dsl,3.0,20,no,0.0
+C-2230,69,78.07,5333.22,month-to-month,dsl,0.0,61,no,0.0
+C-2231,4,62.37,62.62,month-to-month,fiber optic,1.0,71,no,1.0
+C-2232,30,23.46,635.33,month-to-month,dsl,1.0,75,yes,0.0
+C-2233,37,28.7,1093.49,month-to-month,fiber optic,2.0,23,no,1.0
+C-2234,51,40.75,2080.0,two year,fiber optic,1.0,32,no,0.0
+C-2235,45,95.86,4234.68,two year,fiber optic,2.0,20,yes,0.0
+C-2236,41,107.64,4320.96,month-to-month,fiber optic,1.0,75,yes,0.0
+C-2237,23,74.38,1687.69,month-to-month,none,2.0,35,yes,0.0
+C-2238,8,32.13,176.04,one year,none,4.0,51,no,0.0
+C-2239,32,73.3,2379.44,month-to-month,dsl,3.0,47,yes,0.0
+C-2240,19,104.14,1951.92,two year,fiber optic,0.0,61,no,0.0
+C-2241,40,93.95,3717.24,two year,none,1.0,74,no,0.0
+C-2242,58,49.95,2847.81,month-to-month,dsl,1.0,38,no,0.0
+C-2243,40,33.89,1372.7,month-to-month,fiber optic,1.0,67,yes,0.0
+C-2244,42,108.47,4558.51,month-to-month,dsl,1.0,36,no,0.0
+C-2245,4,103.99,429.09,month-to-month,dsl,1.0,30,yes,0.0
+C-2246,47,27.16,1288.23,month-to-month,fiber optic,3.0,24,no,1.0
+C-2247,32,101.07,3229.55,month-to-month,dsl,0.0,41,yes,0.0
+C-2248,9,31.33,214.82,month-to-month,dsl,4.0,53,no,1.0
+C-2249,16,28.08,401.81,month-to-month,fiber optic,3.0,67,yes,0.0
+C-2250,57,94.83,5379.66,month-to-month,dsl,1.0,71,yes,0.0
+C-2251,67,73.49,5058.07,one year,dsl,1.0,51,no,0.0
+C-2252,37,61.8,2198.93,month-to-month,dsl,1.0,43,yes,0.0
+C-2253,71,108.77,7695.44,two year,none,2.0,28,no,0.0
+C-2254,13,102.57,1339.8,month-to-month,none,3.0,75,no,1.0
+C-2255,22,27.53,585.94,month-to-month,dsl,3.0,42,yes,1.0
+C-2256,67,81.14,5506.19,month-to-month,dsl,1.0,66,yes,0.0
+C-2257,13,96.14,1229.77,one year,dsl,1.0,57,no,0.0
+C-2258,48,74.85,3577.55,month-to-month,dsl,1.0,76,no,0.0
+C-2259,16,116.37,1914.87,month-to-month,fiber optic,0.0,79,no,0.0
+C-2260,24,87.86,2226.34,month-to-month,dsl,2.0,62,yes,0.0
+C-2261,35,32.0,1211.49,two year,dsl,8.0,59,no,1.0
+C-2262,26,41.04,1058.16,month-to-month,dsl,4.0,26,yes,1.0
+C-2263,63,101.32,6379.94,month-to-month,none,2.0,19,no,0.0
+C-2264,71,117.69,8359.03,two year,dsl,4.0,52,no,0.0
+C-2265,37,31.44,1172.83,month-to-month,fiber optic,1.0,62,no,0.0
+C-2266,38,31.63,1146.86,month-to-month,fiber optic,1.0,65,yes,1.0
+C-2267,4,95.29,442.04,two year,fiber optic,,33,yes,1.0
+C-2268,17,28.18,492.49,month-to-month,fiber optic,0.0,49,yes,0.0
+C-2269,3,28.58,82.82,month-to-month,dsl,2.0,72,yes,1.0
+C-2270,62,107.33,6571.84,month-to-month,fiber optic,1.0,24,yes,1.0
+C-2271,17,98.84,1684.33,month-to-month,fiber optic,0.0,42,no,0.0
+C-2272,25,106.63,2542.69,two year,fiber optic,0.0,77,yes,0.0
+C-2273,61,84.45,5113.64,one year,dsl,3.0,30,yes,0.0
+C-2274,52,52.96,2717.32,one year,dsl,3.0,37,no,0.0
+C-2275,45,109.01,4924.1,month-to-month,fiber optic,0.0,47,yes,0.0
+C-2276,3,50.68,274.23,one year,fiber optic,0.0,61,yes,0.0
+C-2277,41,48.45,2023.62,one year,fiber optic,2.0,34,no,0.0
+C-2278,41,107.09,4484.84,month-to-month,fiber optic,2.0,67,yes,1.0
+C-2279,23,87.36,2051.22,two year,fiber optic,0.0,32,yes,0.0
+C-2280,54,107.98,5904.05,one year,fiber optic,0.0,41,no,0.0
+C-2281,67,36.97,2597.7,one year,fiber optic,2.0,54,yes,0.0
+C-2282,19,113.42,2107.41,month-to-month,none,0.0,18,yes,0.0
+C-2283,24,80.82,1887.87,month-to-month,dsl,1.0,66,yes,0.0
+C-2284,24,86.13,2110.59,one year,dsl,1.0,60,yes,0.0
+C-2285,61,109.75,6694.51,one year,fiber optic,3.0,70,no,0.0
+C-2286,6,58.55,365.62,month-to-month,fiber optic,1.0,35,yes,0.0
+C-2287,65,91.08,5904.04,month-to-month,none,2.0,43,yes,0.0
+C-2288,56,83.47,4635.56,two year,fiber optic,0.0,74,yes,0.0
+C-2289,35,97.62,3522.05,month-to-month,dsl,3.0,22,no,0.0
+C-2290,43,108.11,4577.24,month-to-month,none,0.0,48,yes,0.0
+C-2291,65,87.29,5718.47,one year,dsl,1.0,48,no,0.0
+C-2292,56,28.49,1629.51,month-to-month,fiber optic,,46,yes,0.0
+C-2293,20,39.58,688.96,month-to-month,dsl,2.0,45,no,1.0
+C-2294,4,113.58,400.32,month-to-month,fiber optic,3.0,65,yes,1.0
+C-2295,48,114.99,5476.45,two year,fiber optic,1.0,30,yes,0.0
+C-2296,11,114.87,1300.27,month-to-month,fiber optic,0.0,74,yes,0.0
+C-2297,7,25.53,154.85,one year,none,1.0,74,yes,0.0
+C-2298,71,58.72,4163.56,two year,dsl,0.0,29,no,0.0
+C-2299,35,94.93,3227.8,one year,fiber optic,0.0,79,no,0.0
+C-2300,47,94.28,4582.34,month-to-month,fiber optic,2.0,34,no,0.0
+C-2301,16,30.25,488.63,month-to-month,dsl,1.0,21,yes,0.0
+C-2302,8,80.51,676.52,month-to-month,none,2.0,43,no,1.0
+C-2303,5,35.72,143.46,one year,fiber optic,0.0,68,yes,0.0
+C-2304,26,69.35,1760.68,two year,fiber optic,1.0,71,no,0.0
+C-2305,1,45.01,169.33,one year,none,2.0,58,no,0.0
+C-2306,31,27.1,715.51,month-to-month,none,,69,no,0.0
+C-2307,24,29.68,730.43,month-to-month,none,0.0,34,no,1.0
+C-2308,38,109.45,4080.35,two year,fiber optic,3.0,73,no,0.0
+C-2309,43,93.49,3993.74,month-to-month,fiber optic,0.0,58,no,0.0
+C-2310,23,111.46,2522.1,two year,fiber optic,1.0,26,yes,0.0
+C-2311,33,67.12,2150.87,month-to-month,fiber optic,3.0,26,no,0.0
+C-2312,6,61.68,372.38,one year,none,1.0,34,yes,1.0
+C-2313,22,56.41,1074.1,two year,fiber optic,1.0,22,yes,0.0
+C-2314,71,81.17,5742.56,month-to-month,dsl,3.0,35,no,0.0
+C-2315,72,55.75,4008.13,month-to-month,none,0.0,80,yes,0.0
+C-2316,35,93.64,3189.05,two year,none,2.0,33,no,0.0
+C-2317,68,98.93,6825.6,month-to-month,dsl,0.0,58,yes,0.0
+C-2318,37,106.08,3886.32,month-to-month,none,0.0,79,yes,0.0
+C-2319,10,45.31,437.66,month-to-month,fiber optic,3.0,33,no,0.0
+C-2320,63,72.59,4534.68,month-to-month,fiber optic,2.0,61,yes,0.0
+C-2321,30,43.45,1298.2,one year,fiber optic,1.0,46,no,1.0
+C-2322,45,25.61,1237.48,month-to-month,none,2.0,35,no,0.0
+C-2323,47,89.95,4388.4,month-to-month,none,2.0,77,no,0.0
+C-2324,23,74.7,1766.57,two year,fiber optic,0.0,59,yes,0.0
+C-2325,53,91.5,4920.22,month-to-month,fiber optic,1.0,45,no,1.0
+C-2326,37,30.41,1236.74,month-to-month,fiber optic,2.0,69,yes,1.0
+C-2327,27,117.57,3190.57,one year,fiber optic,1.0,74,yes,0.0
+C-2328,22,117.46,2686.19,two year,none,1.0,67,yes,0.0
+C-2329,54,66.64,3650.07,one year,fiber optic,3.0,72,yes,0.0
+C-2330,18,105.14,1901.88,two year,dsl,1.0,38,yes,0.0
+C-2331,9,45.38,431.19,month-to-month,dsl,1.0,39,yes,0.0
+C-2332,64,92.81,5821.45,month-to-month,fiber optic,0.0,32,yes,0.0
+C-2333,24,106.41,2572.83,two year,fiber optic,3.0,61,no,0.0
+C-2334,47,100.21,4609.53,two year,none,3.0,68,yes,0.0
+C-2335,52,99.93,5090.72,one year,dsl,1.0,59,yes,0.0
+C-2336,61,66.45,4065.99,month-to-month,fiber optic,1.0,55,yes,0.0
+C-2337,46,100.72,4560.7,month-to-month,fiber optic,2.0,66,yes,0.0
+C-2338,51,88.31,4503.35,month-to-month,none,0.0,29,no,0.0
+C-2339,61,34.72,2126.92,two year,dsl,1.0,41,no,0.0
+C-2340,68,32.96,2253.18,two year,dsl,4.0,62,no,0.0
+C-2341,4,96.1,325.63,month-to-month,dsl,1.0,21,no,0.0
+C-2342,54,82.04,4488.57,month-to-month,none,1.0,75,yes,0.0
+C-2343,13,71.86,928.38,month-to-month,fiber optic,0.0,28,no,1.0
+C-2344,65,109.1,7120.17,month-to-month,dsl,1.0,67,yes,0.0
+C-2345,4,85.32,263.51,one year,fiber optic,2.0,56,yes,0.0
+C-2346,18,60.03,1068.95,one year,dsl,3.0,71,yes,0.0
+C-2347,14,61.74,935.68,month-to-month,none,3.0,66,yes,0.0
+C-2348,44,80.1,3587.46,one year,none,2.0,50,no,0.0
+C-2349,1,94.99,43.17,two year,dsl,4.0,65,yes,1.0
+C-2350,2,76.18,116.9,month-to-month,dsl,2.0,39,yes,1.0
+C-2351,37,70.84,2556.82,month-to-month,none,0.0,54,yes,0.0
+C-2352,70,91.78,6381.93,month-to-month,none,2.0,75,no,0.0
+C-2353,39,89.71,3407.75,month-to-month,dsl,2.0,23,no,1.0
+C-2354,33,101.71,3347.45,month-to-month,fiber optic,2.0,40,no,1.0
+C-2355,48,28.0,1385.15,one year,fiber optic,0.0,19,no,0.0
+C-2356,40,94.48,3728.17,month-to-month,none,0.0,51,no,0.0
+C-2357,28,,1991.07,month-to-month,dsl,0.0,67,yes,0.0
+C-2358,43,29.17,1239.98,two year,dsl,1.0,20,yes,0.0
+C-2359,1,87.18,155.76,month-to-month,dsl,1.0,52,yes,0.0
+C-2360,18,90.79,1594.47,one year,fiber optic,1.0,44,yes,0.0
+C-2361,49,72.27,3503.84,one year,fiber optic,2.0,67,no,0.0
+C-2362,25,98.2,2400.01,two year,dsl,5.0,31,yes,0.0
+C-2363,4,50.82,129.34,one year,fiber optic,1.0,28,yes,0.0
+C-2364,9,41.38,406.82,two year,dsl,5.0,23,no,1.0
+C-2365,63,55.67,3498.43,one year,dsl,1.0,43,yes,0.0
+C-2366,24,61.36,1476.2,month-to-month,none,2.0,48,yes,1.0
+C-2367,2,88.81,260.47,month-to-month,fiber optic,0.0,75,yes,1.0
+C-2368,53,103.17,5554.6,month-to-month,dsl,1.0,47,no,1.0
+C-2369,39,91.21,3450.18,month-to-month,fiber optic,2.0,28,yes,1.0
+C-2370,33,38.7,1319.21,month-to-month,fiber optic,2.0,62,yes,0.0
+C-2371,65,57.16,3730.07,month-to-month,fiber optic,1.0,21,yes,0.0
+C-2372,23,37.21,825.83,month-to-month,fiber optic,1.0,39,no,1.0
+C-2373,42,87.93,3714.36,month-to-month,none,0.0,59,yes,0.0
+C-2374,54,45.82,2362.07,month-to-month,none,0.0,33,yes,0.0
+C-2375,44,72.44,3282.43,one year,fiber optic,0.0,55,no,0.0
+C-2376,15,98.02,1503.77,one year,dsl,1.0,46,no,0.0
+C-2377,50,86.41,4264.26,two year,dsl,1.0,77,yes,0.0
+C-2378,54,50.64,2696.51,month-to-month,dsl,2.0,36,yes,0.0
+C-2379,9,53.96,374.94,two year,none,0.0,75,yes,0.0
+C-2380,12,84.72,996.23,one year,dsl,0.0,57,no,0.0
+C-2381,49,74.75,3631.37,month-to-month,fiber optic,2.0,65,yes,0.0
+C-2382,9,31.25,195.12,two year,fiber optic,2.0,28,no,1.0
+C-2383,64,105.9,6828.09,month-to-month,dsl,2.0,19,no,0.0
+C-2384,8,71.21,652.67,one year,none,2.0,64,no,0.0
+C-2385,71,67.44,4786.46,one year,dsl,2.0,48,yes,0.0
+C-2386,49,41.05,1991.58,month-to-month,fiber optic,2.0,37,no,0.0
+C-2387,32,58.19,1890.35,one year,fiber optic,1.0,74,no,0.0
+C-2388,20,53.95,1077.72,month-to-month,none,1.0,38,no,0.0
+C-2389,25,47.99,1129.41,month-to-month,fiber optic,3.0,45,yes,1.0
+C-2390,54,76.47,4086.96,month-to-month,dsl,4.0,63,no,0.0
+C-2391,55,66.38,3631.63,month-to-month,dsl,1.0,78,no,0.0
+C-2392,16,107.36,1733.89,month-to-month,fiber optic,1.0,74,no,0.0
+C-2393,40,112.37,4495.41,one year,fiber optic,0.0,59,no,0.0
+C-2394,72,43.07,3114.71,month-to-month,fiber optic,2.0,24,yes,0.0
+C-2395,19,31.61,501.48,month-to-month,fiber optic,0.0,24,yes,1.0
+C-2396,50,97.39,4912.74,one year,dsl,2.0,61,no,0.0
+C-2397,13,117.51,1527.85,month-to-month,dsl,1.0,50,no,0.0
+C-2398,61,104.91,6565.44,month-to-month,fiber optic,2.0,26,no,0.0
+C-2399,13,24.27,290.31,one year,dsl,1.0,61,yes,0.0
+C-2400,22,46.12,1035.66,two year,fiber optic,1.0,77,yes,0.0
+C-2401,34,26.16,1073.34,month-to-month,fiber optic,1.0,22,no,1.0
+C-2402,27,100.79,2733.95,month-to-month,dsl,0.0,70,no,0.0
+C-2403,13,77.82,1007.26,one year,dsl,1.0,39,yes,0.0
+C-2404,47,71.32,3287.89,two year,dsl,2.0,43,yes,0.0
+C-2405,2,75.23,249.8,month-to-month,fiber optic,2.0,63,no,1.0
+C-2406,71,46.24,3207.7,month-to-month,dsl,0.0,33,yes,0.0
+C-2407,4,79.76,346.8,month-to-month,fiber optic,1.0,27,yes,1.0
+C-2408,25,24.94,592.72,one year,none,3.0,78,yes,0.0
+C-2409,67,84.02,5617.03,two year,dsl,1.0,39,yes,0.0
+C-2410,12,92.51,1017.56,one year,none,0.0,28,yes,0.0
+C-2411,6,86.61,606.96,month-to-month,fiber optic,0.0,61,no,1.0
+C-2412,54,53.88,2891.46,one year,dsl,1.0,31,no,0.0
+C-2413,6,101.32,528.94,two year,dsl,1.0,66,no,0.0
+C-2414,65,90.69,5976.27,month-to-month,fiber optic,0.0,22,no,0.0
+C-2415,33,34.32,1099.79,two year,dsl,3.0,50,yes,0.0
+C-2416,63,40.73,2587.74,month-to-month,dsl,1.0,43,yes,0.0
+C-2417,18,83.16,1551.57,month-to-month,none,1.0,78,yes,0.0
+C-2418,11,49.78,578.39,one year,fiber optic,4.0,50,yes,0.0
+C-2419,70,33.47,2200.12,month-to-month,none,3.0,76,no,0.0
+C-2420,55,36.88,2073.6,two year,fiber optic,1.0,33,yes,0.0
+C-2421,66,37.9,2494.86,month-to-month,dsl,1.0,47,no,0.0
+C-2422,24,67.87,1607.49,month-to-month,dsl,0.0,69,yes,1.0
+C-2423,30,80.31,2402.21,month-to-month,fiber optic,1.0,28,yes,1.0
+C-2424,42,38.93,1530.41,month-to-month,none,1.0,76,yes,0.0
+C-2425,33,90.4,2995.69,month-to-month,none,0.0,66,yes,0.0
+C-2426,18,48.98,792.95,one year,none,2.0,60,no,0.0
+C-2427,28,51.91,1434.9,month-to-month,none,0.0,33,no,0.0
+C-2428,44,43.46,1922.4,month-to-month,dsl,2.0,69,yes,1.0
+C-2429,3,97.38,361.95,one year,dsl,0.0,71,no,0.0
+C-2430,25,114.14,2800.23,month-to-month,none,3.0,36,no,1.0
+C-2431,22,69.28,1618.51,one year,fiber optic,0.0,54,yes,0.0
+C-2432,6,26.03,217.73,month-to-month,dsl,0.0,21,yes,1.0
+C-2433,9,47.01,395.18,month-to-month,dsl,4.0,42,yes,1.0
+C-2434,36,37.17,1266.05,one year,dsl,2.0,27,yes,0.0
+C-2435,8,102.91,729.43,one year,fiber optic,1.0,53,no,0.0
+C-2436,25,30.15,771.41,two year,fiber optic,4.0,52,yes,1.0
+C-2437,41,114.78,4658.06,month-to-month,fiber optic,0.0,51,yes,0.0
+C-2438,63,78.5,5023.46,month-to-month,fiber optic,3.0,60,no,0.0
+C-2439,8,71.7,529.43,one year,fiber optic,1.0,76,yes,0.0
+C-2440,32,103.35,3248.66,one year,fiber optic,3.0,30,no,1.0
+C-2441,8,24.64,212.31,one year,fiber optic,1.0,31,yes,0.0
+C-2442,31,96.61,2950.32,one year,dsl,1.0,31,yes,0.0
+C-2443,35,33.19,1162.21,one year,fiber optic,2.0,76,yes,0.0
+C-2444,58,102.71,6021.27,month-to-month,dsl,2.0,23,yes,0.0
+C-2445,32,72.8,2337.22,one year,fiber optic,1.0,19,yes,0.0
+C-2446,68,27.87,1903.02,month-to-month,dsl,2.0,28,no,0.0
+C-2447,10,101.99,1033.23,month-to-month,fiber optic,2.0,66,no,1.0
+C-2448,4,24.62,-11.57,one year,dsl,2.0,54,no,1.0
+C-2449,1,35.28,60.75,month-to-month,dsl,2.0,75,yes,0.0
+C-2450,26,98.59,2573.74,month-to-month,dsl,4.0,30,no,1.0
+C-2451,14,66.63,990.86,two year,fiber optic,0.0,42,yes,0.0
+C-2452,7,106.61,785.65,one year,dsl,4.0,52,no,1.0
+C-2453,17,83.0,1397.87,month-to-month,fiber optic,1.0,22,no,1.0
+C-2454,71,81.86,5879.17,two year,dsl,4.0,75,no,0.0
+C-2455,58,50.05,2883.88,month-to-month,fiber optic,0.0,68,yes,0.0
+C-2456,2,34.83,85.73,one year,dsl,,27,no,1.0
+C-2457,66,114.27,7521.6,month-to-month,fiber optic,2.0,71,no,0.0
+C-2458,15,32.06,510.91,month-to-month,dsl,0.0,46,yes,1.0
+C-2459,30,72.79,2159.23,month-to-month,fiber optic,3.0,39,no,0.0
+C-2460,24,48.17,1263.17,month-to-month,fiber optic,0.0,77,yes,0.0
+C-2461,30,47.36,1551.93,month-to-month,fiber optic,1.0,50,yes,0.0
+C-2462,55,79.08,4406.21,month-to-month,fiber optic,2.0,32,no,0.0
+C-2463,52,98.6,5227.38,one year,dsl,2.0,68,no,1.0
+C-2464,43,96.61,4054.18,month-to-month,dsl,1.0,63,yes,0.0
+C-2465,46,105.4,4756.01,month-to-month,dsl,3.0,30,yes,0.0
+C-2466,53,50.12,2635.46,two year,fiber optic,1.0,60,yes,0.0
+C-2467,14,66.71,936.62,one year,fiber optic,1.0,57,yes,0.0
+C-2468,29,22.9,651.22,two year,none,1.0,35,yes,0.0
+C-2469,8,93.7,642.86,month-to-month,fiber optic,3.0,45,yes,1.0
+C-2470,51,51.02,2676.87,month-to-month,fiber optic,0.0,70,no,0.0
+C-2471,32,75.9,2568.82,one year,none,1.0,28,yes,0.0
+C-2472,46,38.25,1842.76,one year,fiber optic,0.0,63,yes,1.0
+C-2473,41,100.66,4197.62,month-to-month,fiber optic,2.0,70,yes,0.0
+C-2474,20,100.46,2023.9,two year,fiber optic,1.0,77,yes,0.0
+C-2475,10,106.24,1007.61,one year,dsl,0.0,38,yes,0.0
+C-2476,71,26.41,1879.82,one year,fiber optic,2.0,34,yes,0.0
+C-2477,22,117.28,2717.02,month-to-month,dsl,1.0,76,yes,0.0
+C-2478,8,45.79,343.44,one year,fiber optic,2.0,47,yes,1.0
+C-2479,23,51.71,1159.76,month-to-month,fiber optic,2.0,53,no,1.0
+C-2480,65,45.94,3058.07,two year,fiber optic,0.0,50,no,0.0
+C-2481,19,47.68,982.21,month-to-month,dsl,0.0,50,yes,0.0
+C-2482,72,75.06,5349.21,month-to-month,fiber optic,1.0,57,yes,0.0
+C-2483,34,45.02,1513.68,month-to-month,dsl,2.0,44,yes,0.0
+C-2484,63,59.8,3734.78,one year,dsl,2.0,42,yes,0.0
+C-2485,48,84.94,,two year,fiber optic,2.0,43,no,0.0
+C-2486,4,102.26,480.78,two year,dsl,2.0,59,no,0.0
+C-2487,37,88.5,3222.24,one year,dsl,3.0,69,yes,0.0
+C-2488,31,79.05,2521.38,two year,dsl,1.0,52,yes,0.0
+C-2489,15,36.18,549.31,one year,dsl,3.0,60,yes,0.0
+C-2490,40,100.35,,month-to-month,none,5.0,44,yes,0.0
+C-2491,8,25.58,225.36,one year,dsl,3.0,66,no,0.0
+C-2492,51,47.36,2409.06,month-to-month,dsl,1.0,42,yes,0.0
+C-2493,60,27.48,1686.16,month-to-month,dsl,1.0,44,yes,0.0
+C-2494,7,86.07,580.58,month-to-month,dsl,1.0,21,yes,1.0
+C-2495,35,57.36,1890.91,month-to-month,fiber optic,2.0,34,yes,1.0
+C-2496,48,84.6,4045.17,two year,dsl,3.0,64,yes,0.0
+C-2497,5,55.31,259.89,two year,none,0.0,23,yes,0.0
+C-2498,29,65.75,1803.25,month-to-month,fiber optic,3.0,32,yes,1.0
+C-2499,19,65.96,1248.49,one year,none,3.0,66,yes,0.0
+C-2500,3,26.38,-55.22,month-to-month,none,3.0,73,no,1.0
+C-2501,58,63.3,3648.8,month-to-month,fiber optic,1.0,44,yes,0.0
+C-2502,33,83.54,2772.65,month-to-month,none,2.0,43,yes,0.0
+C-2503,55,74.42,4099.4,month-to-month,fiber optic,0.0,50,no,0.0
+C-2504,43,,1230.17,month-to-month,fiber optic,2.0,66,yes,0.0
+C-2505,64,86.13,5506.76,month-to-month,fiber optic,1.0,47,no,0.0
+C-2506,72,51.65,3667.84,month-to-month,dsl,3.0,28,no,0.0
+C-2507,44,23.39,1029.86,month-to-month,fiber optic,3.0,45,yes,1.0
+C-2508,26,36.94,964.22,two year,none,0.0,34,yes,0.0
+C-2509,31,69.77,2104.35,month-to-month,fiber optic,1.0,61,no,1.0
+C-2510,60,51.8,3125.4,month-to-month,fiber optic,2.0,26,yes,1.0
+C-2511,31,88.66,2765.45,month-to-month,dsl,3.0,56,yes,1.0
+C-2512,38,45.1,1703.0,month-to-month,fiber optic,0.0,26,no,1.0
+C-2513,14,96.19,1504.03,month-to-month,dsl,2.0,79,yes,0.0
+C-2514,72,49.5,3554.85,month-to-month,fiber optic,1.0,58,no,0.0
+C-2515,47,81.6,3817.05,one year,none,2.0,26,no,0.0
+C-2516,24,98.72,2341.82,one year,dsl,3.0,78,no,0.0
+C-2517,43,59.01,2474.32,one year,fiber optic,1.0,54,no,0.0
+C-2518,29,26.49,812.79,one year,fiber optic,2.0,56,no,1.0
+C-2519,12,73.4,836.19,month-to-month,fiber optic,2.0,21,yes,1.0
+C-2520,63,117.56,7369.36,month-to-month,none,3.0,29,no,0.0
+C-2521,64,115.02,7326.29,month-to-month,dsl,0.0,68,no,0.0
+C-2522,61,43.22,2572.4,month-to-month,fiber optic,0.0,47,no,0.0
+C-2523,27,94.55,2439.03,month-to-month,fiber optic,3.0,56,no,1.0
+C-2524,19,55.12,1017.19,month-to-month,none,1.0,80,no,0.0
+C-2525,4,37.39,206.33,one year,fiber optic,1.0,44,yes,0.0
+C-2526,53,85.93,4567.09,month-to-month,dsl,0.0,41,no,0.0
+C-2527,24,70.08,1783.36,month-to-month,dsl,2.0,68,yes,1.0
+C-2528,65,73.77,4843.86,one year,fiber optic,1.0,22,yes,0.0
+C-2529,63,101.43,6424.15,month-to-month,dsl,0.0,46,yes,0.0
+C-2530,10,54.31,665.47,two year,fiber optic,0.0,71,no,0.0
+C-2531,67,86.04,5758.37,two year,fiber optic,2.0,32,no,0.0
+C-2532,11,57.15,632.75,two year,none,1.0,37,yes,1.0
+C-2533,36,26.1,938.85,month-to-month,dsl,4.0,47,yes,0.0
+C-2534,35,58.29,2140.5,month-to-month,none,1.0,22,yes,1.0
+C-2535,69,113.2,7810.96,one year,dsl,4.0,22,yes,0.0
+C-2536,48,68.39,3240.58,one year,fiber optic,3.0,33,yes,
+C-2537,64,32.39,2111.16,one year,dsl,0.0,74,no,0.0
+C-2538,43,88.03,3732.23,month-to-month,dsl,0.0,31,yes,0.0
+C-2539,60,114.48,6903.48,month-to-month,fiber optic,0.0,64,yes,1.0
+C-2540,62,109.16,6794.82,month-to-month,fiber optic,1.0,44,yes,0.0
+C-2541,62,76.91,4756.11,month-to-month,dsl,3.0,65,yes,0.0
+C-2542,30,58.12,1780.38,month-to-month,dsl,2.0,38,no,1.0
+C-2543,28,77.75,2080.29,two year,fiber optic,0.0,73,yes,
+C-2544,71,100.33,7134.02,month-to-month,none,1.0,41,yes,0.0
+C-2545,55,104.68,5727.32,one year,fiber optic,2.0,67,no,0.0
+C-2546,67,100.61,6926.92,two year,fiber optic,1.0,70,yes,0.0
+C-2547,42,65.73,2770.79,month-to-month,fiber optic,3.0,45,no,1.0
+C-2548,67,33.41,2199.7,month-to-month,dsl,0.0,60,no,0.0
+C-2549,52,76.64,3895.69,one year,fiber optic,2.0,25,no,0.0
+C-2550,54,37.02,2083.93,month-to-month,dsl,1.0,49,no,0.0
+C-2551,13,27.85,339.3,month-to-month,fiber optic,2.0,41,yes,1.0
+C-2552,41,69.87,2813.23,two year,dsl,1.0,78,yes,0.0
+C-2553,53,84.92,4522.62,one year,dsl,3.0,76,yes,0.0
+C-2554,55,104.0,5762.23,two year,fiber optic,3.0,67,yes,0.0
+C-2555,69,97.15,6744.56,two year,none,1.0,77,yes,0.0
+C-2556,24,104.3,2504.48,month-to-month,fiber optic,3.0,79,yes,0.0
+C-2557,22,94.97,2099.69,one year,fiber optic,1.0,66,yes,1.0
+C-2558,70,89.51,6280.78,one year,dsl,3.0,55,yes,0.0
+C-2559,72,22.97,1675.71,one year,dsl,1.0,30,no,0.0
+C-2560,13,82.11,1095.05,one year,fiber optic,1.0,69,yes,0.0
+C-2561,28,33.57,1011.1,one year,dsl,0.0,30,yes,0.0
+C-2562,69,27.63,1910.14,two year,fiber optic,0.0,29,yes,0.0
+C-2563,15,37.02,502.21,month-to-month,dsl,1.0,73,no,0.0
+C-2564,57,101.04,5749.9,one year,dsl,2.0,25,yes,0.0
+C-2565,9,93.41,889.69,month-to-month,none,0.0,26,no,1.0
+C-2566,13,113.08,1353.92,one year,dsl,0.0,50,yes,0.0
+C-2567,57,115.98,6495.11,one year,dsl,2.0,54,yes,0.0
+C-2568,44,107.76,4801.13,one year,dsl,0.0,20,no,0.0
+C-2569,40,34.76,1489.21,month-to-month,fiber optic,1.0,41,yes,1.0
+C-2570,62,106.32,6509.6,month-to-month,fiber optic,1.0,32,yes,0.0
+C-2571,23,102.51,2364.26,month-to-month,none,2.0,37,yes,0.0
+C-2572,37,105.62,3881.97,month-to-month,fiber optic,0.0,29,yes,1.0
+C-2573,44,36.56,1591.69,month-to-month,dsl,1.0,60,yes,1.0
+C-2574,54,33.21,1813.2,two year,fiber optic,1.0,47,yes,0.0
+C-2575,24,110.69,2572.52,month-to-month,dsl,0.0,78,yes,0.0
+C-2576,46,38.69,1707.77,two year,fiber optic,1.0,18,no,1.0
+C-2577,33,57.39,1874.29,month-to-month,none,0.0,66,yes,0.0
+C-2578,40,65.77,2621.35,one year,dsl,3.0,75,yes,0.0
+C-2579,63,33.95,2065.66,one year,fiber optic,2.0,48,no,0.0
+C-2580,29,23.98,746.75,one year,dsl,1.0,62,yes,0.0
+C-2581,49,117.43,5726.93,one year,dsl,3.0,45,no,0.0
+C-2582,68,,7191.46,one year,fiber optic,0.0,55,yes,0.0
+C-2583,55,109.58,6045.27,two year,fiber optic,2.0,75,no,0.0
+C-2584,72,49.32,3542.66,one year,dsl,1.0,51,no,0.0
+C-2585,43,43.13,1909.03,month-to-month,dsl,2.0,54,yes,1.0
+C-2586,21,62.88,1259.81,month-to-month,fiber optic,4.0,80,no,1.0
+C-2587,72,65.52,4626.61,one year,none,3.0,49,no,0.0
+C-2588,47,22.54,1039.24,month-to-month,fiber optic,0.0,28,no,1.0
+C-2589,18,96.81,1746.5,month-to-month,fiber optic,1.0,61,yes,0.0
+C-2590,23,117.68,2625.99,one year,dsl,0.0,61,yes,0.0
+C-2591,19,72.75,1292.05,month-to-month,fiber optic,2.0,32,yes,1.0
+C-2592,61,59.27,3627.32,one year,fiber optic,5.0,63,no,0.0
+C-2593,7,59.7,368.64,one year,dsl,2.0,22,yes,0.0
+C-2594,54,31.22,1591.47,one year,fiber optic,,38,yes,0.0
+C-2595,40,,1964.75,one year,fiber optic,1.0,71,no,0.0
+C-2596,6,70.2,380.13,two year,dsl,0.0,56,yes,1.0
+C-2597,45,63.46,2930.44,one year,dsl,3.0,56,no,0.0
+C-2598,55,74.32,4089.45,two year,dsl,1.0,57,yes,0.0
+C-2599,53,103.51,5505.19,month-to-month,dsl,1.0,28,no,1.0
+C-2600,39,43.62,1687.43,one year,dsl,2.0,78,yes,0.0
+C-2601,25,24.66,443.91,one year,fiber optic,1.0,36,yes,1.0
+C-2602,12,25.67,234.15,month-to-month,dsl,3.0,67,yes,1.0
+C-2603,1,34.88,26.71,month-to-month,fiber optic,3.0,80,yes,1.0
+C-2604,26,76.77,2019.73,one year,fiber optic,0.0,33,yes,0.0
+C-2605,46,99.59,4464.81,month-to-month,none,2.0,57,yes,0.0
+C-2606,3,107.13,317.91,two year,dsl,1.0,20,no,0.0
+C-2607,72,82.97,5900.89,month-to-month,dsl,1.0,58,yes,0.0
+C-2608,43,60.7,2625.35,month-to-month,fiber optic,5.0,45,yes,0.0
+C-2609,22,36.83,809.0,one year,fiber optic,3.0,22,yes,1.0
+C-2610,70,60.54,4286.13,month-to-month,dsl,0.0,60,yes,0.0
+C-2611,14,53.91,824.08,month-to-month,dsl,2.0,79,no,1.0
+C-2612,69,105.52,7310.71,one year,dsl,1.0,23,yes,0.0
+C-2613,21,68.73,1499.26,month-to-month,fiber optic,0.0,74,no,1.0
+C-2614,28,43.71,1201.11,month-to-month,fiber optic,2.0,71,no,0.0
+C-2615,31,49.72,1724.82,one year,dsl,0.0,52,no,0.0
+C-2616,72,35.1,2447.98,one year,dsl,2.0,74,no,0.0
+C-2617,19,110.18,2059.12,one year,fiber optic,0.0,37,yes,0.0
+C-2618,71,26.83,1963.52,month-to-month,fiber optic,1.0,63,no,0.0
+C-2619,25,23.23,629.68,month-to-month,fiber optic,1.0,61,no,0.0
+C-2620,21,39.57,862.65,two year,fiber optic,1.0,54,no,0.0
+C-2621,46,99.84,4636.54,one year,dsl,1.0,70,yes,0.0
+C-2622,50,72.25,3477.07,month-to-month,fiber optic,0.0,73,yes,0.0
+C-2623,25,82.08,2155.3,two year,dsl,0.0,67,no,0.0
+C-2624,10,56.34,550.15,month-to-month,dsl,0.0,55,yes,0.0
+C-2625,29,28.59,910.09,one year,none,0.0,79,no,0.0
+C-2626,39,104.19,3931.23,one year,none,2.0,53,yes,0.0
+C-2627,3,40.42,137.94,two year,fiber optic,0.0,58,yes,0.0
+C-2628,6,25.17,114.39,two year,fiber optic,5.0,29,yes,1.0
+C-2629,67,76.98,5194.85,month-to-month,fiber optic,2.0,38,yes,0.0
+C-2630,3,30.0,110.61,one year,dsl,1.0,74,yes,0.0
+C-2631,30,31.19,959.49,month-to-month,fiber optic,0.0,49,no,0.0
+C-2632,56,98.84,5466.21,one year,fiber optic,1.0,50,no,0.0
+C-2633,24,69.19,1656.86,one year,fiber optic,3.0,69,no,1.0
+C-2634,36,45.18,1614.77,month-to-month,fiber optic,2.0,38,no,1.0
+C-2635,7,55.47,420.49,month-to-month,dsl,1.0,34,no,0.0
+C-2636,58,92.01,5400.88,month-to-month,dsl,2.0,18,yes,0.0
+C-2637,46,28.37,1314.8,month-to-month,dsl,1.0,32,no,1.0
+C-2638,62,33.18,1974.21,month-to-month,none,0.0,50,no,0.0
+C-2639,63,81.16,5120.07,two year,fiber optic,1.0,63,no,0.0
+C-2640,26,80.27,2256.74,month-to-month,fiber optic,0.0,38,yes,0.0
+C-2641,3,115.36,453.07,one year,fiber optic,2.0,45,no,1.0
+C-2642,25,57.96,1255.66,two year,dsl,1.0,31,yes,0.0
+C-2643,11,28.25,314.87,one year,dsl,4.0,69,yes,0.0
+C-2644,39,73.6,2930.99,month-to-month,fiber optic,1.0,51,no,0.0
+C-2645,11,83.28,904.23,two year,none,3.0,27,no,1.0
+C-2646,67,35.4,2341.89,one year,fiber optic,2.0,56,yes,0.0
+C-2647,44,75.07,3285.73,one year,fiber optic,1.0,39,yes,0.0
+C-2648,19,40.99,814.7,two year,dsl,0.0,72,no,0.0
+C-2649,67,103.09,6832.38,one year,none,1.0,34,yes,0.0
+C-2650,56,102.18,5799.34,month-to-month,dsl,1.0,72,yes,0.0
+C-2651,32,63.24,2020.04,two year,none,1.0,61,no,0.0
+C-2652,11,114.81,1202.13,month-to-month,fiber optic,1.0,26,no,0.0
+C-2653,25,116.06,2974.58,two year,dsl,1.0,65,yes,1.0
+C-2654,43,34.41,1379.2,month-to-month,dsl,2.0,63,yes,0.0
+C-2655,56,57.3,3172.71,month-to-month,dsl,2.0,46,yes,0.0
+C-2656,19,79.63,1475.81,month-to-month,fiber optic,0.0,28,yes,1.0
+C-2657,54,30.14,1766.92,month-to-month,none,3.0,48,no,0.0
+C-2658,21,58.73,1188.8,two year,fiber optic,2.0,56,no,0.0
+C-2659,18,47.07,707.19,month-to-month,fiber optic,2.0,26,yes,1.0
+C-2660,33,113.4,3704.38,one year,none,1.0,39,yes,0.0
+C-2661,12,61.51,767.73,month-to-month,none,1.0,62,yes,0.0
+C-2662,30,95.22,2907.57,two year,none,0.0,52,yes,0.0
+C-2663,26,59.12,1685.1,month-to-month,none,0.0,80,yes,0.0
+C-2664,21,34.65,819.1,month-to-month,fiber optic,0.0,31,yes,0.0
+C-2665,56,104.86,5884.37,month-to-month,none,0.0,67,no,0.0
+C-2666,24,22.04,471.02,one year,fiber optic,1.0,44,yes,0.0
+C-2667,51,27.37,1501.43,two year,dsl,1.0,32,no,0.0
+C-2668,52,56.98,2939.0,two year,fiber optic,1.0,77,yes,0.0
+C-2669,48,87.94,4178.34,month-to-month,dsl,,57,no,0.0
+C-2670,20,54.8,1068.89,month-to-month,dsl,2.0,51,no,0.0
+C-2671,60,28.37,1620.8,month-to-month,none,2.0,36,yes,0.0
+C-2672,18,52.51,914.95,month-to-month,fiber optic,1.0,73,yes,0.0
+C-2673,20,45.52,895.25,one year,fiber optic,0.0,19,no,0.0
+C-2674,63,22.52,1466.25,month-to-month,dsl,1.0,25,yes,0.0
+C-2675,25,73.34,1808.27,one year,fiber optic,0.0,29,yes,0.0
+C-2676,51,33.2,1610.82,two year,dsl,0.0,59,yes,0.0
+C-2677,4,49.6,94.15,month-to-month,fiber optic,4.0,24,no,1.0
+C-2678,45,83.55,3773.37,month-to-month,dsl,1.0,68,yes,0.0
+C-2679,63,91.61,5776.15,month-to-month,fiber optic,0.0,30,yes,1.0
+C-2680,52,47.29,2423.05,month-to-month,fiber optic,2.0,60,yes,0.0
+C-2681,42,53.6,2220.82,month-to-month,dsl,2.0,68,no,0.0
+C-2682,62,45.7,2858.65,one year,fiber optic,3.0,73,yes,0.0
+C-2683,22,113.86,2595.31,month-to-month,fiber optic,0.0,36,no,0.0
+C-2684,28,40.29,1077.41,one year,fiber optic,3.0,22,no,0.0
+C-2685,5,39.59,203.73,two year,fiber optic,0.0,65,yes,0.0
+C-2686,51,64.72,3363.01,two year,dsl,0.0,46,yes,0.0
+C-2687,53,40.17,2078.56,one year,fiber optic,1.0,77,no,0.0
+C-2688,55,37.04,2036.18,month-to-month,fiber optic,2.0,29,no,0.0
+C-2689,54,31.2,1682.33,month-to-month,dsl,1.0,54,yes,0.0
+C-2690,10,83.46,749.37,month-to-month,dsl,1.0,25,yes,0.0
+C-2691,48,80.76,3887.43,two year,dsl,1.0,48,yes,0.0
+C-2692,55,84.42,4645.15,two year,fiber optic,0.0,18,yes,1.0
+C-2693,15,96.24,1479.68,month-to-month,none,0.0,65,yes,0.0
+C-2694,35,53.33,1789.4,month-to-month,fiber optic,2.0,56,yes,0.0
+C-2695,66,110.17,7271.87,month-to-month,fiber optic,1.0,24,yes,0.0
+C-2696,30,92.39,2861.51,month-to-month,none,1.0,49,no,0.0
+C-2697,55,99.25,5593.79,two year,dsl,1.0,44,no,0.0
+C-2698,39,91.21,3640.4,month-to-month,dsl,1.0,60,no,0.0
+C-2699,48,56.41,2631.17,month-to-month,none,1.0,49,no,0.0
+C-2700,46,49.17,2291.14,month-to-month,fiber optic,1.0,46,no,0.0
+C-2701,47,62.56,2908.92,month-to-month,dsl,2.0,70,yes,0.0
+C-2702,57,31.31,1803.12,month-to-month,dsl,0.0,50,no,0.0
+C-2703,66,65.32,4260.93,two year,fiber optic,3.0,69,yes,0.0
+C-2704,22,26.14,463.7,month-to-month,fiber optic,1.0,73,yes,0.0
+C-2705,67,22.38,1477.07,one year,fiber optic,0.0,71,no,0.0
+C-2706,46,111.42,5172.29,month-to-month,none,1.0,78,no,0.0
+C-2707,43,88.18,3810.46,month-to-month,fiber optic,0.0,61,yes,0.0
+C-2708,24,75.94,1848.75,month-to-month,fiber optic,3.0,53,no,1.0
+C-2709,31,54.75,1711.31,month-to-month,dsl,3.0,51,yes,0.0
+C-2710,47,76.77,3634.48,month-to-month,dsl,4.0,30,yes,1.0
+C-2711,27,107.59,2939.35,month-to-month,fiber optic,2.0,70,yes,0.0
+C-2712,21,84.63,1759.38,two year,dsl,0.0,61,yes,0.0
+C-2713,59,79.84,4715.95,one year,dsl,2.0,73,no,0.0
+C-2714,30,66.18,2098.71,two year,none,3.0,62,yes,0.0
+C-2715,47,55.19,2603.16,month-to-month,fiber optic,1.0,48,yes,0.0
+C-2716,3,89.06,269.95,one year,fiber optic,2.0,36,no,0.0
+C-2717,6,116.17,703.71,one year,dsl,1.0,80,yes,1.0
+C-2718,62,62.78,3878.2,month-to-month,fiber optic,1.0,64,yes,0.0
+C-2719,11,59.65,627.85,month-to-month,dsl,0.0,73,yes,1.0
+C-2720,58,63.1,3673.36,month-to-month,fiber optic,1.0,54,yes,0.0
+C-2721,65,62.85,4052.38,one year,dsl,2.0,50,yes,0.0
+C-2722,35,117.1,4089.04,month-to-month,none,0.0,20,no,0.0
+C-2723,64,89.85,5699.02,month-to-month,dsl,2.0,22,no,0.0
+C-2724,31,56.48,1757.9,two year,none,2.0,62,yes,0.0
+C-2725,69,57.66,4016.51,month-to-month,none,2.0,32,yes,0.0
+C-2726,18,63.36,1126.71,two year,dsl,2.0,23,yes,1.0
+C-2727,31,25.52,660.58,two year,fiber optic,1.0,66,no,0.0
+C-2728,29,72.67,2145.8,two year,none,2.0,57,yes,0.0
+C-2729,57,99.89,5701.54,one year,none,2.0,25,yes,0.0
+C-2730,4,85.41,277.08,month-to-month,none,0.0,49,no,0.0
+C-2731,60,41.05,2513.26,one year,dsl,1.0,47,no,0.0
+C-2732,2,91.89,92.88,one year,fiber optic,2.0,18,yes,1.0
+C-2733,23,91.07,2162.56,one year,none,4.0,56,yes,0.0
+C-2734,43,47.2,2025.87,month-to-month,none,1.0,42,yes,1.0
+C-2735,11,81.8,752.32,month-to-month,dsl,1.0,73,no,0.0
+C-2736,36,80.65,2914.99,month-to-month,none,1.0,25,yes,0.0
+C-2737,72,102.62,7362.24,month-to-month,dsl,0.0,71,yes,0.0
+C-2738,60,35.06,2067.4,one year,none,1.0,18,no,0.0
+C-2739,3,40.7,74.15,two year,fiber optic,0.0,66,yes,1.0
+C-2740,43,68.65,2943.68,one year,none,1.0,67,yes,0.0
+C-2741,44,26.24,1123.02,one year,fiber optic,0.0,43,no,1.0
+C-2742,5,61.9,188.82,month-to-month,fiber optic,2.0,35,yes,1.0
+C-2743,47,97.67,4673.17,month-to-month,fiber optic,2.0,26,no,0.0
+C-2744,38,36.28,1362.76,month-to-month,dsl,0.0,39,no,0.0
+C-2745,50,66.16,3260.42,month-to-month,fiber optic,2.0,60,yes,0.0
+C-2746,22,117.02,2501.09,month-to-month,none,0.0,63,no,0.0
+C-2747,19,70.57,,month-to-month,dsl,1.0,29,no,0.0
+C-2748,53,69.84,3617.12,month-to-month,none,5.0,18,no,0.0
+C-2749,52,75.64,3941.99,one year,fiber optic,1.0,53,no,0.0
+C-2750,12,39.86,440.38,month-to-month,fiber optic,1.0,54,yes,0.0
+C-2751,16,36.13,543.93,month-to-month,dsl,1.0,79,yes,0.0
+C-2752,43,87.03,3670.56,month-to-month,dsl,1.0,65,no,0.0
+C-2753,60,59.99,3559.08,one year,dsl,1.0,52,yes,0.0
+C-2754,15,49.83,748.02,one year,dsl,1.0,55,yes,0.0
+C-2755,16,25.01,415.46,month-to-month,none,2.0,58,yes,1.0
+C-2756,59,103.22,6038.92,month-to-month,dsl,0.0,46,yes,0.0
+C-2757,51,25.1,1274.19,two year,none,1.0,60,no,0.0
+C-2758,65,94.0,6167.75,one year,dsl,2.0,30,no,0.0
+C-2759,57,58.67,3236.12,one year,dsl,1.0,70,no,0.0
+C-2760,69,79.47,5483.02,month-to-month,fiber optic,1.0,72,yes,0.0
+C-2761,14,45.78,579.12,two year,fiber optic,0.0,45,yes,0.0
+C-2762,20,36.92,669.98,two year,fiber optic,1.0,46,no,1.0
+C-2763,18,73.21,1334.75,month-to-month,dsl,,49,yes,1.0
+C-2764,4,88.78,319.68,one year,dsl,1.0,69,no,0.0
+C-2765,57,40.77,2244.8,month-to-month,fiber optic,1.0,29,no,1.0
+C-2766,48,63.89,3152.8,one year,dsl,1.0,39,yes,0.0
+C-2767,7,64.69,512.64,month-to-month,fiber optic,0.0,56,yes,0.0
+C-2768,15,42.73,515.35,month-to-month,fiber optic,1.0,61,no,1.0
+C-2769,14,76.24,,two year,none,4.0,36,yes,0.0
+C-2770,30,36.01,1118.87,two year,fiber optic,0.0,25,no,1.0
+C-2771,33,70.94,2322.5,month-to-month,fiber optic,5.0,49,no,1.0
+C-2772,21,32.89,788.23,two year,dsl,0.0,58,yes,0.0
+C-2773,67,68.61,4636.93,month-to-month,fiber optic,2.0,66,no,0.0
+C-2774,16,51.91,850.03,month-to-month,dsl,1.0,18,yes,
+C-2775,41,65.42,2615.8,two year,none,3.0,19,yes,0.0
+C-2776,32,63.64,2068.42,month-to-month,dsl,0.0,42,no,0.0
+C-2777,28,109.16,2973.56,month-to-month,dsl,0.0,53,no,0.0
+C-2778,60,69.03,4226.64,one year,fiber optic,2.0,18,no,0.0
+C-2779,71,100.58,7168.62,month-to-month,dsl,0.0,28,no,0.0
+C-2780,1,43.66,-9.95,month-to-month,fiber optic,0.0,44,yes,1.0
+C-2781,34,55.8,1949.5,month-to-month,fiber optic,3.0,35,yes,1.0
+C-2782,9,29.21,408.59,one year,none,2.0,62,yes,0.0
+C-2783,32,62.39,1982.33,month-to-month,fiber optic,2.0,20,yes,1.0
+C-2784,45,86.2,3914.78,month-to-month,dsl,1.0,73,yes,0.0
+C-2785,30,102.46,3045.73,one year,fiber optic,0.0,28,yes,0.0
+C-2786,23,76.33,1761.14,month-to-month,dsl,2.0,45,no,0.0
+C-2787,23,83.45,1821.38,month-to-month,fiber optic,1.0,80,yes,0.0
+C-2788,22,39.02,858.41,one year,fiber optic,2.0,59,no,0.0
+C-2789,24,25.57,616.51,one year,none,3.0,80,no,0.0
+C-2790,27,98.0,2762.93,month-to-month,dsl,0.0,19,no,0.0
+C-2791,50,38.04,1785.32,two year,none,5.0,63,yes,0.0
+C-2792,7,30.75,196.99,one year,fiber optic,2.0,22,no,1.0
+C-2793,3,112.01,419.76,month-to-month,dsl,0.0,56,no,0.0
+C-2794,38,114.5,4335.28,one year,none,3.0,38,yes,0.0
+C-2795,50,81.16,4046.86,one year,dsl,1.0,66,yes,0.0
+C-2796,19,58.35,1054.49,one year,dsl,0.0,25,yes,0.0
+C-2797,15,101.99,1469.23,one year,fiber optic,5.0,74,no,1.0
+C-2798,45,41.65,1755.57,one year,dsl,3.0,48,no,0.0
+C-2799,28,63.22,1729.26,two year,none,1.0,50,yes,0.0
+C-2800,53,56.27,2918.0,one year,dsl,2.0,53,no,0.0
+C-2801,11,109.62,1213.49,two year,none,2.0,20,yes,0.0
+C-2802,9,110.3,941.5,one year,dsl,1.0,37,yes,1.0
+C-2803,40,84.49,3348.43,two year,dsl,0.0,62,no,0.0
+C-2804,29,32.63,916.88,two year,fiber optic,0.0,78,no,0.0
+C-2805,53,68.29,3616.24,month-to-month,dsl,0.0,80,no,0.0
+C-2806,37,45.55,1651.0,month-to-month,none,0.0,51,yes,0.0
+C-2807,26,106.95,2711.68,one year,dsl,0.0,34,yes,0.0
+C-2808,12,35.29,429.05,month-to-month,fiber optic,1.0,48,yes,0.0
+C-2809,12,27.21,395.91,one year,dsl,1.0,47,yes,0.0
+C-2810,55,89.63,4938.0,one year,dsl,2.0,43,yes,0.0
+C-2811,17,65.52,1074.2,two year,none,2.0,40,no,0.0
+C-2812,37,102.48,3783.76,month-to-month,fiber optic,0.0,72,no,0.0
+C-2813,59,29.16,1587.15,one year,fiber optic,2.0,42,yes,0.0
+C-2814,65,98.9,6419.44,month-to-month,fiber optic,0.0,19,yes,0.0
+C-2815,20,25.58,485.58,month-to-month,fiber optic,0.0,63,yes,1.0
+C-2816,8,24.69,136.85,month-to-month,none,2.0,59,yes,1.0
+C-2817,56,66.29,3663.35,month-to-month,fiber optic,2.0,41,no,0.0
+C-2818,50,43.24,2135.33,month-to-month,dsl,0.0,57,yes,0.0
+C-2819,24,79.0,1960.51,one year,fiber optic,2.0,77,no,0.0
+C-2820,43,24.48,1123.62,one year,dsl,1.0,76,yes,0.0
+C-2821,14,25.4,295.27,month-to-month,none,1.0,67,yes,0.0
+C-2822,51,91.81,4648.63,month-to-month,dsl,1.0,54,no,0.0
+C-2823,53,42.18,2203.52,month-to-month,fiber optic,2.0,19,yes,1.0
+C-2824,22,,1923.06,two year,fiber optic,0.0,50,yes,0.0
+C-2825,34,93.99,3205.12,two year,none,1.0,69,no,0.0
+C-2826,25,27.7,698.53,month-to-month,none,1.0,71,yes,1.0
+C-2827,3,95.9,322.56,month-to-month,fiber optic,4.0,66,yes,0.0
+C-2828,10,47.77,438.93,month-to-month,dsl,1.0,80,yes,0.0
+C-2829,70,59.4,4246.65,one year,fiber optic,1.0,50,yes,0.0
+C-2830,33,30.32,1000.45,month-to-month,dsl,0.0,24,yes,0.0
+C-2831,11,102.51,1071.98,month-to-month,fiber optic,1.0,49,yes,0.0
+C-2832,4,75.83,288.39,month-to-month,dsl,1.0,38,no,0.0
+C-2833,26,70.45,1911.78,month-to-month,none,3.0,70,no,0.0
+C-2834,71,114.98,8135.95,month-to-month,fiber optic,0.0,66,yes,0.0
+C-2835,28,54.11,1576.8,month-to-month,dsl,0.0,44,yes,0.0
+C-2836,72,107.51,7700.07,one year,fiber optic,0.0,42,yes,0.0
+C-2837,36,91.09,3229.47,month-to-month,fiber optic,1.0,28,yes,1.0
+C-2838,56,111.14,6266.71,month-to-month,fiber optic,0.0,20,yes,0.0
+C-2839,57,109.15,6164.74,one year,fiber optic,0.0,37,no,0.0
+C-2840,3,117.14,404.89,month-to-month,none,1.0,33,yes,0.0
+C-2841,1,34.64,57.5,one year,fiber optic,1.0,34,yes,0.0
+C-2842,67,98.42,6537.36,two year,none,0.0,80,no,0.0
+C-2843,68,99.23,6743.0,month-to-month,fiber optic,1.0,60,no,0.0
+C-2844,10,83.86,802.93,two year,dsl,3.0,52,yes,0.0
+C-2845,47,48.77,2314.87,one year,dsl,2.0,29,yes,0.0
+C-2846,67,114.65,7804.26,one year,none,2.0,70,no,0.0
+C-2847,69,41.62,2847.68,month-to-month,fiber optic,0.0,58,yes,1.0
+C-2848,22,69.96,1573.82,month-to-month,fiber optic,1.0,50,no,1.0
+C-2849,59,72.06,4253.13,month-to-month,dsl,0.0,47,no,0.0
+C-2850,47,37.54,1765.94,two year,dsl,1.0,52,yes,0.0
+C-2851,67,91.36,6110.38,one year,dsl,2.0,70,yes,0.0
+C-2852,11,30.53,280.1,month-to-month,fiber optic,1.0,63,yes,1.0
+C-2853,44,88.54,3917.54,month-to-month,fiber optic,0.0,48,yes,0.0
+C-2854,2,103.47,188.17,month-to-month,dsl,4.0,60,yes,1.0
+C-2855,26,55.54,1385.23,month-to-month,dsl,3.0,76,no,0.0
+C-2856,1,90.1,156.02,one year,dsl,0.0,38,no,0.0
+C-2857,32,37.05,1192.04,month-to-month,fiber optic,1.0,74,no,0.0
+C-2858,59,103.21,6074.56,one year,fiber optic,2.0,56,no,0.0
+C-2859,48,113.4,5530.3,one year,none,1.0,29,no,0.0
+C-2860,23,36.66,723.83,one year,dsl,1.0,78,yes,0.0
+C-2861,31,88.42,2823.75,two year,fiber optic,1.0,61,yes,0.0
+C-2862,27,70.56,1847.91,month-to-month,none,1.0,42,no,0.0
+C-2863,53,73.02,3883.81,one year,dsl,0.0,31,no,0.0
+C-2864,20,89.82,1758.18,one year,fiber optic,1.0,75,yes,0.0
+C-2865,7,68.92,422.44,month-to-month,fiber optic,1.0,69,no,0.0
+C-2866,37,79.63,3031.71,month-to-month,dsl,1.0,20,yes,1.0
+C-2867,60,44.17,2770.85,month-to-month,fiber optic,4.0,58,yes,1.0
+C-2868,35,58.34,2027.52,month-to-month,dsl,1.0,25,no,0.0
+C-2869,15,105.06,1597.71,month-to-month,dsl,2.0,36,yes,0.0
+C-2870,4,32.55,133.9,month-to-month,fiber optic,3.0,53,yes,1.0
+C-2871,68,79.37,5509.64,one year,none,0.0,33,no,0.0
+C-2872,55,39.69,2045.6,month-to-month,fiber optic,1.0,50,no,0.0
+C-2873,12,103.27,1263.75,month-to-month,fiber optic,1.0,45,yes,0.0
+C-2874,6,77.59,418.28,month-to-month,dsl,1.0,54,no,1.0
+C-2875,10,60.69,453.76,month-to-month,dsl,3.0,68,yes,0.0
+C-2876,28,45.98,1264.01,two year,dsl,0.0,27,no,0.0
+C-2877,59,63.94,,month-to-month,dsl,0.0,68,yes,0.0
+C-2878,12,113.93,1324.52,month-to-month,none,2.0,32,no,1.0
+C-2879,59,70.88,4233.32,month-to-month,dsl,3.0,20,no,1.0
+C-2880,1,67.07,144.98,month-to-month,dsl,1.0,46,yes,1.0
+C-2881,54,93.64,5055.73,one year,fiber optic,0.0,37,yes,0.0
+C-2882,21,58.39,1234.02,one year,fiber optic,3.0,29,yes,1.0
+C-2883,70,63.03,4300.54,month-to-month,dsl,1.0,44,no,0.0
+C-2884,35,54.35,1855.7,one year,fiber optic,2.0,72,no,0.0
+C-2885,20,36.49,788.76,month-to-month,dsl,2.0,54,no,1.0
+C-2886,18,90.53,1633.48,two year,fiber optic,2.0,63,no,0.0
+C-2887,60,105.81,6372.48,one year,fiber optic,2.0,27,yes,0.0
+C-2888,30,108.94,3276.86,month-to-month,fiber optic,3.0,22,no,1.0
+C-2889,26,106.56,2913.04,one year,fiber optic,1.0,39,yes,0.0
+C-2890,53,65.37,3436.63,two year,fiber optic,0.0,66,no,0.0
+C-2891,39,49.27,2025.88,month-to-month,dsl,3.0,73,yes,0.0
+C-2892,48,83.24,4004.2,two year,dsl,2.0,24,no,0.0
+C-2893,33,113.65,3860.57,two year,fiber optic,3.0,48,yes,0.0
+C-2894,5,91.8,379.38,month-to-month,fiber optic,0.0,42,yes,1.0
+C-2895,1,69.51,81.51,one year,dsl,1.0,64,yes,0.0
+C-2896,3,88.13,238.8,one year,fiber optic,0.0,30,no,1.0
+C-2897,42,96.16,4047.79,month-to-month,dsl,0.0,48,yes,0.0
+C-2898,37,110.25,4158.7,month-to-month,dsl,0.0,71,yes,0.0
+C-2899,54,95.27,5169.2,two year,dsl,2.0,47,yes,0.0
+C-2256,67,81.14,5506.19,month-to-month,dsl,1.0,66,yes,0.0
+C-2538,43,88.03,3732.23,month-to-month,dsl,0.0,31,yes,0.0
+C-2259,16,116.37,1914.87,month-to-month,fiber optic,0.0,79,no,0.0
+C-2485,48,84.94,,two year,fiber optic,2.0,43,no,0.0
+C-2453,17,83.0,1397.87,month-to-month,fiber optic,1.0,22,no,1.0
+C-2841,1,34.64,57.5,one year,fiber optic,1.0,34,yes,0.0
+C-2862,27,70.56,1847.91,month-to-month,none,1.0,42,no,0.0
+C-2891,39,49.27,2025.88,month-to-month,dsl,3.0,73,yes,0.0
+C-2060,57,53.4,3026.46,two year,dsl,2.0,51,no,0.0
+C-2063,45,38.9,1735.07,month-to-month,none,3.0,30,yes,0.0
